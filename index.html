@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Beauty Skin by Marina – Kozmetički salon Slavonski Brod | Pedikura, Manikura, Depilacija, Lash Lift</title>
-<meta name="description" content="Beauty Skin by Marina – kozmetički salon u Slavonskom Brodu. Medicinska i estetska pedikura, manikura, trajni lak, depilacija voskom i šećernom pastom, Lash Lift, Brow Lift, njega lica, anticelulitni tretmani, poklon bonovi. Ante Starčevića 38. ☎ 098 962 5786.">
+<title>Pedikura i kozmetički salon Slavonski Brod | Beauty Skin by Marina</title>
+<meta name="description" content="Medicinska i estetska pedikura, manikura, trajni lak, depilacija, Lash i Brow Lift u Slavonskom Brodu. Ante Starčevića 38 · ☎ 098 962 5786">
 <meta name="keywords" content="
   pedikura Slavonski Brod, manikura Slavonski Brod, medicinska pedikura Slavonski Brod,
   kozmetički salon Slavonski Brod, salon ljepote Slavonski Brod, beauty salon Slavonski Brod,
@@ -157,8 +157,10 @@
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap');
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 :root{
   --pink:#D4317A;--pink-light:#f8e8f0;--black:#0d0d0d;--dark:#1a1a1a;
@@ -192,7 +194,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(13,13,13,0.9
 .btn-outline{color:#aaa;padding:16px 0;font-size:11px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #444;transition:color 0.2s,border-color 0.2s;}
 .btn-outline:hover{color:var(--white);border-color:var(--white);}
 .hero-right{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:80px 80px 80px 40px;position:relative;z-index:2;border-left:1px solid #1e1e1e;}
-.logo-hero{width:100%;max-width:420px;display:block;}
+.logo-hero{width:100%;max-width:420px;height:auto;display:block;}
 .logo-panel{background:#fff;padding:36px 40px;width:100%;max-width:420px;}
 .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px;width:100%;max-width:400px;}
 .stat{padding:20px;border:1px solid #222;position:relative;}
@@ -741,7 +743,7 @@ nav { animation: slideDown 0.6s ease both; }
     <li><a href="#strucnjaci" onclick="closeMenu()">Stručnjaci</a></li>
     <li><a href="#brendovi" onclick="closeMenu()">Brendovi</a></li>
     <li><a href="#kontakt" onclick="closeMenu()">Kontakt</a></li>
-    <li><a href="tel:0989625786" class="nav-cta">Rezerviraj</a></li>
+    <li><a href="tel:+385989625786" class="nav-cta">Rezerviraj</a></li>
   </ul>
   <button class="nav-hamburger" id="navHamburger" onclick="toggleMenu()" aria-label="Izbornik">
     <span></span><span></span><span></span>
@@ -761,12 +763,12 @@ nav { animation: slideDown 0.6s ease both; }
       Specijaliziramo se za medicinsku pedikuru i njegu stopala – kurje oči, urasli nokti, zadebljana koža. Manikura, trajni lak, depilacija, njega lica i još mnogo više. Vidljivi rezultati već od prvog tretmana.
     </p>
     <div class="hero-actions">
-      <a href="tel:0989625786" class="btn-primary">Rezerviraj termin</a>
+      <a href="tel:+385989625786" class="btn-primary">Rezerviraj termin</a>
       <a href="#usluge" class="btn-outline">Pogledaj usluge →</a>
     </div>
   </div>
   <div class="hero-right">
-    <img src="logo-white.png" alt="Beauty Skin by Marina – Kozmetički salon" class="logo-hero" loading="lazy">
+    <img src="logo-white.png" alt="Beauty Skin by Marina – Kozmetički salon" class="logo-hero" width="1315" height="559" fetchpriority="high">
 
     <div class="hero-stats reveal-stagger">
       <div class="stat">
@@ -847,42 +849,42 @@ nav { animation: slideDown 0.6s ease both; }
       <div class="section-eyebrow">Što radimo</div>
       <h2 class="section-title">Naše <em>usluge</em></h2>
     </div>
-    <a href="tel:0989625786" class="section-link">Rezerviraj termin →</a>
+    <a href="tel:+385989625786" class="section-link">Rezerviraj termin →</a>
   </div>
   <div class="services-grid reveal-stagger">
     <div class="service-card" onclick="openPopup(1)" style="cursor:pointer;">
       <div class="service-num">01</div>
-      <div class="service-title">Medicinska pedikura</div>
+      <h3 class="service-title">Medicinska pedikura</h3>
       <p class="service-desc">Estetska i medicinska pedikura, uklanjanje uraslog nokta i kurjeg oka, rezanje noktiju, masaža stopala, trajni lak, LiftUp gel. Stručna njega s vidljivim rezultatom odmah.</p>
     </div>
     <div class="service-card" onclick="openPopup(2)" style="cursor:pointer;">
       <div class="service-num">02</div>
-      <div class="service-title">Manikura</div>
+      <h3 class="service-title">Manikura</h3>
       <p class="service-desc">Klasična manikura i lakiranje, french manikura, masaža dlanova, parafinska kupka za ruke, skidanje i popravak gela.</p>
     </div>
     <div class="service-card" onclick="openPopup(3)" style="cursor:pointer;">
       <div class="service-num">03</div>
-      <div class="service-title">Trajni lak</div>
+      <h3 class="service-title">Trajni lak</h3>
       <p class="service-desc">Trajni lak za ruke i noge – dugotrajni sjaj koji ne puca ni ne ljušti. Dostupan u širokoj paleti boja. Traje do 3 tjedna bez dorade.</p>
     </div>
     <div class="service-card" onclick="openPopup(4)" style="cursor:pointer;">
       <div class="service-num">04</div>
-      <div class="service-title">Depilacija voskom</div>
+      <h3 class="service-title">Depilacija voskom</h3>
       <p class="service-desc">Cijele noge, potkoljenice, natkoljenice, bikini, brazilka, pazuh, ruke, leđa, lice, brada. Brzo, precizno, dugotrajno.</p>
     </div>
     <div class="service-card" onclick="openPopup(5)" style="cursor:pointer;">
       <div class="service-num">05</div>
-      <div class="service-title">Depilacija šećernom pastom</div>
+      <h3 class="service-title">Depilacija šećernom pastom</h3>
       <p class="service-desc">Prirodnija alternativa vosku – nježnija za kožu. Potkoljenice, bikini, brazilka, pazuh, lice, brada i leđa.</p>
     </div>
     <div class="service-card" onclick="openPopup(6)" style="cursor:pointer;">
       <div class="service-num">06</div>
-      <div class="service-title">Njega lica i obrva</div>
+      <h3 class="service-title">Njega lica i obrva</h3>
       <p class="service-desc">Korekcija i bojanje obrva, korekcija koncem, masaža i piling lica, kompletna njega lica. Lash Lift, Brow Lift i kombinirani paket za savršen pogled.</p>
     </div>
     <div class="service-card" onclick="openPopup(7)" style="cursor:pointer;">
       <div class="service-num">07</div>
-      <div class="service-title">Anticelulitni tretmani & poklon bonovi</div>
+      <h3 class="service-title">Anticelulitni tretmani & poklon bonovi</h3>
       <p class="service-desc">Anticelulitni tretman, masaža i piling za glatku i toniranu kožu. Poklon bonovi 10€ i 20€ – savršen poklon za svaku prigodu.</p>
     </div>
   </div>
@@ -1741,7 +1743,7 @@ nav { animation: slideDown 0.6s ease both; }
     </div>
     <div class="info-block">
       <div class="info-label">Telefon</div>
-      <div class="info-value"><a href="tel:0989625786">098 962 5786</a></div>
+      <div class="info-value"><a href="tel:+385989625786">098 962 5786</a></div>
     </div>
     <div class="info-block">
       <div class="info-label">Email</div>
@@ -1755,7 +1757,7 @@ nav { animation: slideDown 0.6s ease both; }
         Nedjelja: zatvoreno
       </div>
     </div>
-    <a href="tel:0989625786" class="btn-primary" style="margin-top:8px;display:inline-block;">Nazovite za termin</a>
+    <a href="tel:+385989625786" class="btn-primary" style="margin-top:8px;display:inline-block;">Nazovite za termin</a>
   </div>
   <a href="https://maps.google.com/?q=Ante+Star%C4%8Devi%C4%87a+38+Slavonski+Brod" target="_blank" 
      class="map-placeholder reveal from-right" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-decoration:none;cursor:pointer;transition:background 0.3s;" 
@@ -1777,7 +1779,7 @@ nav { animation: slideDown 0.6s ease both; }
     <div class="footer-links">
       <a href="https://www.facebook.com/beautyskinbymarina" target="_blank">Facebook</a>
       <a href="https://www.instagram.com/beautyskinbymarina" target="_blank">Instagram</a>
-      <a href="tel:0989625786">098 962 5786</a>
+      <a href="tel:+385989625786">098 962 5786</a>
       <a href="#" onclick="openPrivacy();return false;">Privatnost</a>
     </div>
   </div>
@@ -1805,7 +1807,7 @@ nav { animation: slideDown 0.6s ease both; }
     <div class="popup-desc" id="popupDesc"></div>
     <ul class="popup-items" id="popupItems"></ul>
     <div class="popup-actions">
-      <a href="tel:0989625786" class="btn-primary">📞 Rezerviraj termin</a>
+      <a href="tel:+385989625786" class="btn-primary">📞 Rezerviraj termin</a>
       <span class="popup-tel">098 962 5786</span>
     </div>
     <div style="display:flex;justify-content:space-between;margin-top:28px;padding-top:20px;border-top:1px solid #1e1e1e;">
@@ -1924,7 +1926,7 @@ document.addEventListener('keydown', e => {
     <hr class="privacy-divider">
 
     <h3>Tko smo</h3>
-    <p>Beauty Skin by Marina, obrt za uljepšavanje. Vlasnica: Marina Jakić. Adresa: Ante Starčevića 38, 35000 Slavonski Brod, Hrvatska. Kontakt: <a href="tel:0989625786" style="color:var(--pink);">098 962 5786</a></p>
+    <p>Beauty Skin by Marina, obrt za uljepšavanje. Vlasnica: Marina Jakić. Adresa: Ante Starčevića 38, 35000 Slavonski Brod, Hrvatska. Kontakt: <a href="tel:+385989625786" style="color:var(--pink);">098 962 5786</a></p>
 
     <h3>Koje podatke prikupljamo</h3>
     <p>Ova web stranica ne prikuplja nikakve osobne podatke posjetitelja. Nije potrebna registracija, prijava ni ispunjavanje formulara.</p>
@@ -1949,14 +1951,14 @@ document.addEventListener('keydown', e => {
 
     <h3>Kontakt za pitanja o privatnosti</h3>
     <p>Beauty Skin by Marina · Ante Starčevića 38 · 35000 Slavonski Brod<br>
-    Tel: <a href="tel:0989625786" style="color:var(--pink);">098 962 5786</a></p>
+    Tel: <a href="tel:+385989625786" style="color:var(--pink);">098 962 5786</a></p>
 
     <p style="margin-top:28px;font-size:11px;color:#555;">Zadnja izmjena: srpanj 2026.</p>
   </div>
 </div>
 
 <!-- Floating CTA (telefon) -->
-<a href="tel:0989625786" class="float-cta" title="Nazovite Beauty Skin by Marina">
+<a href="tel:+385989625786" class="float-cta" title="Nazovite Beauty Skin by Marina">
   <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="#fff">
     <!-- lak za nokte -->
     <rect x="13" y="2" width="6" height="3" rx="1"/>
